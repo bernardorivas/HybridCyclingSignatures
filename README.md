@@ -4,6 +4,8 @@ Learning continuous manifold embeddings of discontinuous hybrid dynamical system
 
 Given a hybrid system $H = (X, \varphi, G, r)$ with state space $X$, continuous flow $\varphi$, guard $G$, and reset map $r$, the code learns an embedding of the hybrid suspension $\Sigma_H(X) = X \cup (G \times [0,1]) / {\sim}$ into $\mathbb{R}^{d+k}$ for some $k\geq 0$ such that the discrete semiflow $\Phi_H(\tau, \cdot)$ lifts to a continuous map in the embedded space.
 
+This README describes the original `src/` + `scripts/` pipeline. The manuscript's results come from `chyll_v2/` and `period_doubling/`; `AGENTS.md` maps every subsystem and gives the commands to regenerate the results.
+
 ## Systems
 
 - **Rimless Wheel** (2D state: $[\theta, \dot{\theta}]$) -- toy example.
@@ -17,13 +19,13 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Requires Python 3.10+. Default compute device is MPS (Apple Silicon); falls back to CUDA, then CPU.
+`requirements.txt` is unpinned, so this installs the newest versions; the recorded runs used Python 3.13. Default compute device is MPS (Apple Silicon); falls back to CUDA, then CPU.
 
 ## Usage
 
 ```bash
 # Train
-python scripts/train.py            # Rimless wheel
+python scripts/train_rimless.py    # Rimless wheel
 python scripts/train_compass.py    # Compass gait
 
 # Regenerate figures from a saved model
@@ -72,7 +74,7 @@ src/
   losses.py         Composite loss computation
   visualize.py      Publication-quality plotting (Okabe-Ito palette)
 scripts/
-  train.py          Rimless wheel training loop
+  train_rimless.py  Rimless wheel training loop
   train_compass.py  Compass-gait training loop
   replot.py         Reload saved model, regenerate figures
   true_suspension.py  Analytic suspension visualization
