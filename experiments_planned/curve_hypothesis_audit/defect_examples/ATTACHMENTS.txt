@@ -1,0 +1,11 @@
+Files to attach to package-defects-for-David-Hien.md, in the order the note refers to them.
+All are in this folder. The other files here read our stored outputs and are not attached.
+
+defect1_short.jl
+defect1_short.out.txt
+defect1_edge_boxes_units.jl
+defect1_edge_boxes_units.out.txt
+defect2_short.jl
+defect2_short.out.txt
+defect2_fix_edge.jl
+defect2_fix_edge.out.txt

@@ -1,0 +1,52 @@
+[ Info: Complex built with 36 edges and 12 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 35/36 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 24 points and 1 cohomology basis vectors.
+[ Info: Complex built with 36 edges and 12 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 35/36 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 24 points and 1 cohomology basis vectors.
+[ Info: Complex built with 36 edges and 12 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 35/36 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 24 points and 1 cohomology basis vectors.
+comparison space: 24 boxes, beta_1 = 1
+
+1. One edge, from angle 0 to angle 0.6
+endpoint boxes (positions / boxsize, direction label): [3, 0, 0, 1] and [3, 2, -1, 1], Chebyshev distance 2, both in Y: true
+package edge_boxes:  [[1, 0, 0, 1], [1, 0, -1, 1], [1, 1, -1, 1]]
+  boxes in Y: 0 of 3
+  map_edge_to_cubes: 0 nonzero entries, boundary Dict{Vector{Int64}, Int64}()
+positions divided by boxsize before the same call: [[3, 0, 0, 1], [3, 1, 0, 1], [3, 1, -1, 1], [3, 2, -1, 1]]
+  boxes in Y: 3 of 4
+  induced_one_chain: 2 nonzero entries, boundary Dict([3, 2, -1, 1] => 1, [3, 0, 0, 1] => -1) (expected +1 at [3, 2, -1, 1], -1 at [3, 0, 0, 1])
+CubicalComparisonSpace (positions only), same edge: [[3, 0], [3, 1], [3, 2]]
+
+2. Coarse trajectory, 12 samples per turn, two turns, in the comparison space of the dense sampling
+consecutive d_C 0.5176 to 0.5176; consecutive edges with endpoint boxes >= 2 apart: 15 of 23
+package, positions in the original unit: births Float64[], rank at t = 0.3: 0
+package, positions in box units:     births [1.4895204919483638e-16] (original unit), rank at t = 0.3: 1
+same boxes in both spaces: true
+
+3. Dense trajectory, one turn with a gap of angle 0.6 (only the closing edge is long), threshold 0.7
+largest consecutive d_C 0.01424 (max_consecutive_distance), closing pair d_C 0.59104, its endpoint boxes 2 apart
+package, positions in the original unit: births Float64[], rank at t = 0.7: 0
+package, positions in box units:     births [0.5910404133226794] (original unit), rank at t = 0.7: 1

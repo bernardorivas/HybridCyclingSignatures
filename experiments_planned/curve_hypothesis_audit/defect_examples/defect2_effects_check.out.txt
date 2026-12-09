@@ -1,0 +1,32 @@
+A. E1 raw arm, differences within arcs, segment b1.00
+[ Info: Complex built with 10776 edges and 41904 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 10775/10776 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 1032 points and 1 cohomology basis vectors.
+tube carrier in box units: 1032 boxes, beta_1 = 1
+a1_raw_within_N0064: reset edge (32, 33), 22 boxes, 10 in the carrier, fix_edge calls 1, route 22 boxes with y in [0, 5], 0 with y < 0; samples of the segment have y label in [0, 8]; stored: n_bars=0 first_birth=
+a1_raw_within_N0128: reset edge (64, 65), 21 boxes, 8 in the carrier, fix_edge calls 1, route 21 boxes with y in [-7, 0], 13 with y < 0; samples of the segment have y label in [0, 8]; stored: n_bars=1 first_birth=0.015623431315877168
+a1_raw_within_N0256: reset edge (128, 129), 21 boxes, 8 in the carrier, fix_edge calls 1, route 21 boxes with y in [-7, 0], 13 with y < 0; samples of the segment have y label in [0, 8]; stored: n_bars=1 first_birth=0.007812303910055175
+a1_raw_within_N0512: reset edge (256, 257), 21 boxes, 8 in the carrier, fix_edge calls 1, route 21 boxes with y in [-7, 0], 13 with y < 0; samples of the segment have y label in [0, 8]; stored: n_bars=1 first_birth=0.0039062254886196696
+
+B. Archived raw compass period 2, stride 2, box size 0.3
+[ Info: Complex built with 235 edges and 326 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 234/235 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 72 points and 1 cohomology basis vectors.
+carrier: 72 boxes, beta_1 = 1
+jump edge 18: position step 1.7618; package box list: 11 boxes, chain with 0 nonzero entries; positions in box units: 19 boxes, 3 in the carrier, induced_one_chain: error: Could not reach
+jump edge 38: position step 2.6728; package box list: 12 boxes, chain with 0 nonzero entries; positions in box units: 22 boxes, 3 in the carrier, induced_one_chain: error: Could not reach
+jump edge 56: position step 2.1488; package box list: 11 boxes, chain with 0 nonzero entries; positions in box units: 20 boxes, 3 in the carrier, induced_one_chain: error: Could not reach

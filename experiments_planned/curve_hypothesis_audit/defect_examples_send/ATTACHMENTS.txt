@@ -1,0 +1,16 @@
+Files to attach to package-defects-for-David-Hien.md, in the order the note refers to them.
+All are in this folder.
+
+defect1_short.jl
+defect1_short.out.txt
+defect1_edge_boxes_units.jl
+defect1_edge_boxes_units.out.txt
+defect2_short.jl
+defect2_short.out.txt
+defect2_fix_edge.jl
+defect2_fix_edge.out.txt
+
+The scripts need only CyclingSignatures.jl at commit feda773 and, for the two defect 1 scripts, LinearAlgebra from the standard library. Run a script from this folder with
+JULIA_NUM_THREADS=1 julia --project=<path to CyclingSignatures.jl at commit feda773> <script>.jl
+with the dependencies of that checkout installed, including the unregistered StepFunctions.jl. Any other Julia environment in which that commit and StepFunctions.jl are installed can replace the checkout in --project.
+Each .out.txt is the output of a run with Julia 1.13.4, single-threaded and offline, from a package export of that commit. The only change to the captured output is that a path to the package is written <package> and a path to the folder of the script is written <scratch>. defect2_short.jl ends with an error on purpose (exit status 1).

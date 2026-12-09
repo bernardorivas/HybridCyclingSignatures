@@ -1,0 +1,6 @@
+{"label": "archived_compass_phi007_diff",
+ "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/compass_gait_phi007/continuous_lift_chyll_v2_compass_positions.csv", "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/compass_gait_phi007/continuous_lift_chyll_v2_compass_tangents.csv",
+ "boxsize": 0.3, "sb_radius": 1, "stride": 1, "r_max": 0.5, "report_radii": [0.05],
+ "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/compass_gait_phi007", "stored_prefix": "subsegments_chyll_v2_compass_phaseA", "field": 2,
+ "ground_truth": {"type": "chyll-tags", "system": "compass", "model": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/runs/compass_gait_phi007/model.pt", "config": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/runs/compass_gait_phi007/config.json", "stored_lift": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/compass_gait_phi007/continuous_lift_chyll_v2_compass.npy", "n_impacts": 10, "n_s": 50, "max_time": 5.0, "max_step": 0.01, "phi": 0.07, "ic_offset": "-0.27,0.27,-0.38,-1.09"},
+ "package_check": 40, "tri_samples": 1000, "tri_radii": [0.05, 0.1, 0.2, 0.3, 0.5]}

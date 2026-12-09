@@ -1,0 +1,54 @@
+{
+  "label": "compass__raw__boxsize_0p4",
+  "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/raw/boxsize_0p4/compass_phi007_raw_positions.csv",
+  "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/raw/boxsize_0p4/compass_phi007_raw_tangents.csv",
+  "boxsize": 0.4,
+  "sb_radius": 1,
+  "stride": 1,
+  "r_max": 0.4,
+  "report_radii": [
+    0.05,
+    0.4
+  ],
+  "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/raw/boxsize_0p4",
+  "stored_prefix": "subsegments_compass_phi007_raw",
+  "field": 2,
+  "package_check": 20,
+  "tri_samples": 300,
+  "tri_radii": [
+    0.05,
+    0.4
+  ],
+  "edge_maps": "literal",
+  "ground_truth": {
+    "type": "edges_csv",
+    "path": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/E2/compass__raw__boxsize_0p4/T2_detection/detection_detected_edges.csv"
+  },
+  "e2": {
+    "system": "compass_phi007",
+    "arm": "raw",
+    "cell": "boxsize_0p4",
+    "samples": 760,
+    "dimension": 5,
+    "beta1_Y_stored": 0,
+    "C": 0.4,
+    "h_E2": 2.4120727544046674,
+    "first_grid_radius_above_h_E2": null,
+    "longest_lengths": [
+      470,
+      600
+    ],
+    "eval_radius": 0.4,
+    "n_runs": 200,
+    "segment_lengths": "20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,170,180,190,200,210,220,230,240,250,260,270,280,290,300,310,320,330,340,350,360,370,380,390,400,410,420,430,440,450,460,470,480,490,500,510,520,530,540,550,560,570,580,590,600",
+    "r_subdivisions": 101,
+    "max_rank_stored": 3,
+    "detection": {
+      "status": "ok",
+      "exact_vs_truth": true,
+      "truth_edges": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/E2/compass__raw__boxsize_0p4/T2_detection/truth_edges_stride1.csv",
+      "detected_edges": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/E2/compass__raw__boxsize_0p4/T2_detection/detection_detected_edges.csv"
+    },
+    "edge_classes_used": "fixed-threshold detection (equal to the truth)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "label": "followup_rimless_phaseB_vfield_above_bound",
+ "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/followup_2026-11-18/rimless_above_bound/continuous_lift_chyll_v2_phaseB_vfield/continuous_lift_chyll_v2_phaseB_vfield_positions.csv",
+ "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/followup_2026-11-18/rimless_above_bound/continuous_lift_chyll_v2_phaseB_vfield/continuous_lift_chyll_v2_phaseB_vfield_tangents.csv",
+ "boxsize": 0.3,
+ "sb_radius": 1,
+ "stride": 1,
+ "r_max": 0.3,
+ "report_radii": [
+  0.001,
+  0.002,
+  0.255,
+  0.275,
+  0.3
+ ],
+ "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/followup_2026-11-18/rimless_above_bound/continuous_lift_chyll_v2_phaseB_vfield",
+ "stored_prefix": "subsegments_continuous_lift_chyll_v2_phaseB_vfield",
+ "field": 2,
+ "max_rank": 3,
+ "ground_truth": {
+  "type": "tags_csv",
+  "path": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/archived/archived_rimless_phaseB_diff/tags.csv"
+ },
+ "package_check": 40,
+ "tri_samples": 1000,
+ "tri_radii": [
+  0.001,
+  0.002,
+  0.01,
+  0.05,
+  0.1,
+  0.2,
+  0.3
+ ]
+}

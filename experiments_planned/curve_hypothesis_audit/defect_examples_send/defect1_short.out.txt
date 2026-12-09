@@ -1,0 +1,25 @@
+[ Info: Complex built with 36 edges and 12 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 35/36 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 24 points and 1 cohomology basis vectors.
+[ Info: Complex built with 36 edges and 12 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 35/36 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 24 points and 1 cohomology basis vectors.
+CS.edge_boxes(cs, x1, x2) = [[1, 0, 0, 1], [1, 0, -1, 1], [1, 1, -1, 1]]
+CS.map_edge_to_cubes(cs, x1, x2) = sparsevec(Int64[], Int64[], 36)
+CS.edge_boxes_sphere_bundle(x1[1:2] ./ 0.3, x2[1:2] ./ 0.3, normalize(x1[3:4], Inf), normalize(x2[3:4], Inf), 1) = [[3, 0, 0, 1], [3, 1, 0, 1], [3, 1, -1, 1], [3, 2, -1, 1]]
+(cycling_signature(ts, 1:400, 0.7)).birth_vector = Float64[]
+0.3 .* (cycling_signature(ts1, 1:400, 0.7 / 0.3)).birth_vector = [0.5910404133226794]

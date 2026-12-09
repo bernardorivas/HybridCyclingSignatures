@@ -1,0 +1,15 @@
+segments: 860 (box units), 860 (original unit); with a bar: 521 and 367; lost: 154, gained: 0
+audit rows of the lost bars: 154
+category a: 13 segments, threshold (first birth) 0.0624 to 0.2595, bound 0.0624 to 0.2549
+category b-cloud: 6 segments, threshold (first birth) 0.0624 to 0.2436, bound 0.0624 to 0.2436
+category b-split: 9 segments, threshold (first birth) 0.06243 to 0.2439, bound 0.06247 to 0.2439
+category c: 126 segments, threshold (first birth) 0 to 0.2504, bound 0.0624 to 0.2595
+cases: {'a2_exact': 18, 'a6_fd': 18, 'a3_translation_eta0p080': 4, 'a3_translation_eta0p160': 6, 'a5_fd': 18, 'a5_field': 18, 'a5_autodiff': 18, 'a5early_fd': 18, 'a5early_field': 18, 'a5early_autodiff': 18}
+raw arm, differences within arcs (tube_raw):
+  N = 8: 10 segments, 5 contain a reset edge, 0 have a bar, 0 both
+  N = 16: 10 segments, 5 contain a reset edge, 0 have a bar, 0 both
+  N = 32: 10 segments, 5 contain a reset edge, 0 have a bar, 0 both
+  N = 64: 10 segments, 6 contain a reset edge, 0 have a bar, 0 both
+  N = 128: 10 segments, 6 contain a reset edge, 6 have a bar, 6 both
+  N = 256: 10 segments, 6 contain a reset edge, 6 have a bar, 6 both
+  N = 512: 10 segments, 6 contain a reset edge, 6 have a bar, 6 both

@@ -1,0 +1,17 @@
+archived: 4 T3 outputs, 4436 consecutive edges, fix_edge called: literal 0, corrected 0
+  runs: archived_compass_phi007_diff, archived_compass_phi007_vfield, archived_rimless_phaseB_diff, archived_rimless_phaseB_vfield
+E2: 58 T3 outputs, 64046 consecutive edges, fix_edge called: literal 0, corrected 217
+  runs: compass__exact_suspension_corner_filled__boxsize_0p6__corrected_map, compass__exact_suspension_exact_directions__boxsize_0p6__corrected_map, compass__exact_suspension_finite_difference_directions__boxsize_0p6__corrected_map
+E2 raw runs, jump edges:
+  compass__raw__boxsize_0p1: 9 jumps, 9 at box distance >= 2; literal: path 0, all boxes dropped 9; corrected: mapped 0, fix_edge called 9
+  compass__raw__boxsize_0p2: 9 jumps, 9 at box distance >= 2; literal: path 0, all boxes dropped 9; corrected: mapped 0, fix_edge called 9
+  compass__raw__boxsize_0p3: 9 jumps, 9 at box distance >= 2; literal: path 0, all boxes dropped 9; corrected: mapped 0, fix_edge called 9
+  compass__raw__boxsize_0p4: 9 jumps, 9 at box distance >= 2; literal: path 0, all boxes dropped 9; corrected: mapped 0, fix_edge called 9
+  compass__raw__boxsize_0p6: 9 jumps, 9 at box distance >= 2; literal: path 0, all boxes dropped 9; corrected: mapped 0, fix_edge called 9
+  compass__raw__stored_parameters: 9 jumps, 9 at box distance >= 2; literal: path 0, all boxes dropped 9; corrected: mapped 0, fix_edge called 9
+  rimless__raw__boxsize_0p1: 4 jumps, 4 at box distance >= 2; literal: path 0, all boxes dropped 4; corrected: mapped 4, fix_edge called 4
+  rimless__raw__boxsize_0p2: 4 jumps, 4 at box distance >= 2; literal: path 0, all boxes dropped 4; corrected: mapped 4, fix_edge called 0
+  rimless__raw__boxsize_0p3: 4 jumps, 4 at box distance >= 2; literal: path 0, all boxes dropped 4; corrected: mapped 4, fix_edge called 0
+  rimless__raw__boxsize_0p4: 4 jumps, 4 at box distance >= 2; literal: path 0, all boxes dropped 0; corrected: mapped 4, fix_edge called 0
+  rimless__raw__boxsize_0p6: 4 jumps, 0 at box distance >= 2; literal: path 0, all boxes dropped 0; corrected: mapped 0, fix_edge called 0
+  rimless__raw__stored_parameters: 4 jumps, 4 at box distance >= 2; literal: path 0, all boxes dropped 4; corrected: mapped 4, fix_edge called 0

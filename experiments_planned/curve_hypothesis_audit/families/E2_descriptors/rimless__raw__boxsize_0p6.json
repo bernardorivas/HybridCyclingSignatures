@@ -1,0 +1,54 @@
+{
+  "label": "rimless__raw__boxsize_0p6",
+  "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/rimless/raw/boxsize_0p6/rimless_raw_positions.csv",
+  "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/rimless/raw/boxsize_0p6/rimless_raw_tangents.csv",
+  "boxsize": 0.6,
+  "sb_radius": 1,
+  "stride": 1,
+  "r_max": 0.6,
+  "report_radii": [
+    0.001,
+    0.6
+  ],
+  "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/rimless/raw/boxsize_0p6",
+  "stored_prefix": "subsegments_rimless_raw",
+  "field": 2,
+  "package_check": 20,
+  "tri_samples": 300,
+  "tri_radii": [
+    0.001,
+    0.6
+  ],
+  "edge_maps": "literal",
+  "ground_truth": {
+    "type": "edges_csv",
+    "path": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/E2/rimless__raw__boxsize_0p6/T2_detection/detection_detected_edges.csv"
+  },
+  "e2": {
+    "system": "rimless",
+    "arm": "raw",
+    "cell": "boxsize_0p6",
+    "samples": 710,
+    "dimension": 3,
+    "beta1_Y_stored": 0,
+    "C": 0.6,
+    "h_E2": 0.833855148558574,
+    "first_grid_radius_above_h_E2": null,
+    "longest_lengths": [
+      270,
+      300
+    ],
+    "eval_radius": 0.6,
+    "n_runs": 100,
+    "segment_lengths": "20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,170,180,190,200,210,220,230,240,250,260,270,280,290,300",
+    "r_subdivisions": 101,
+    "max_rank_stored": 3,
+    "detection": {
+      "status": "ok",
+      "exact_vs_truth": true,
+      "truth_edges": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/E2/rimless__raw__boxsize_0p6/T2_detection/truth_edges_stride1.csv",
+      "detected_edges": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/E2/rimless__raw__boxsize_0p6/T2_detection/detection_detected_edges.csv"
+    },
+    "edge_classes_used": "fixed-threshold detection (equal to the truth)"
+  }
+}

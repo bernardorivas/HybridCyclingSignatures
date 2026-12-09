@@ -1,0 +1,27 @@
+{
+ "label": "archived_bb_phaseB_long_plateau",
+ "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/bouncing_ball/continuous_lift_chyll_v2_bb_phaseB_long_positions.csv",
+ "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/bouncing_ball/continuous_lift_chyll_v2_bb_phaseB_long_tangents.csv",
+ "boxsize": 0.3,
+ "sb_radius": 1,
+ "stride": 1,
+ "r_max": 0.3,
+ "report_radii": [
+  0.25
+ ],
+ "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/bouncing_ball",
+ "stored_prefix": "subsegments_chyll_v2_bb_phaseB_long_plateau",
+ "field": 2,
+ "ground_truth": {
+  "type": "tags_csv",
+  "path": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/archived/_ground_truth/continuous_lift_chyll_v2_bb_phaseB_long_tags.csv"
+ },
+ "metadata_file": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/bouncing_ball/subsegments_chyll_v2_bb_phaseB_long_plateau_metadata.txt",
+ "metadata_beta1_Y": 1,
+ "metadata_C": 0.3,
+ "metadata_dim": 7,
+ "metadata_samples": 2004,
+ "metadata_samples_post_stride": 2004,
+ "metadata_n_runs": 200,
+ "metadata_r_subdivisions": 101
+}

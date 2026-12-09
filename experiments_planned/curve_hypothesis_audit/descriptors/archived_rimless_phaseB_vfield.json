@@ -1,0 +1,6 @@
+{"label": "archived_rimless_phaseB_vfield",
+ "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/rimless_wheel/continuous_lift_chyll_v2_phaseB_vfield_positions.csv", "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/rimless_wheel/continuous_lift_chyll_v2_phaseB_vfield_tangents.csv",
+ "boxsize": 0.3, "sb_radius": 1, "stride": 1, "r_max": 0.002, "report_radii": [0.001],
+ "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/rimless_wheel", "stored_prefix": "subsegments_chyll_v2_phaseB_vfield", "field": 2,
+ "ground_truth": {"type": "chyll-tags", "system": "rimless", "model": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/runs/rimless_wheel_phaseB_finetune/model.pt", "config": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/runs/rimless_wheel_phaseB_finetune/config.json", "stored_lift": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/rimless_wheel/continuous_lift_chyll_v2_phaseB_vfield.npy", "n_impacts": 5, "n_s": 50, "max_time": 50.0, "max_step": 0.01},
+ "package_check": 40, "tri_samples": 1000, "tri_radii": [0.001, 0.002]}

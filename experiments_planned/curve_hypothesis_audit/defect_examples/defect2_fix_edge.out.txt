@@ -1,0 +1,35 @@
+[ Info: Complex built with 20 edges and 4 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 19/20 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 16 points and 1 cohomology basis vectors.
+[ Info: Complex built with 16 edges and 2 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 16/16 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 15 points and 0 cohomology basis vectors.
+┌ Warning: The carrier has trivial first cohomology.
+└ @ CyclingSignatures ~/Work/Projects/hybrid-cycling-signatures/code/CyclingSignatures.jl/src/comparison-space.jl:95
+ring carrier: 16 boxes, beta_1 = 1
+
+1. Edge across the hole
+boxes of the straight segment: [[-2, 0], [-1, 0], [0, 0], [1, 0], [2, 0]]
+fix_edge(p, q): [[-2, 0], [-2, -1], [-1, -2], [0, -2], [1, -2], [2, -1], [2, 0]]
+fix_edge(q, p): [[2, 0], [2, -1], [1, -2], [0, -2], [-1, -2], [-2, -1], [-2, 0]]
+annotation of the edge p -> q: sparsevec(Int64[], Int64[], 1), of q -> p: sparsevec(Int64[], Int64[], 1), of the closed path p -> q -> p: sparsevec(Int64[], Int64[], 1)
+upper half q -> p, closed by the edge p -> q: annotation sparsevec([1], [1], 1)
+lower half q -> p (its mirror image in y), closed by the same edge: annotation sparsevec(Int64[], Int64[], 1)
+
+2. U-shaped carrier: ends (0,0) and (0,2), joined only through x = 6
+carrier: 15 boxes, beta_1 = 0; the box (0,1) of the straight segment is not in it
+induced_one_chain: error: Could not reach

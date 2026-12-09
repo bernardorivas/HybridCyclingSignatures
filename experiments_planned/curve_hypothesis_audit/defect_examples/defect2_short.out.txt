@@ -1,0 +1,44 @@
+[ Info: Complex built with 20 edges and 4 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 19/20 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 16 points and 1 cohomology basis vectors.
+[ Info: Complex built with 16 edges and 2 triangles
+[ Info: Generating boundary matrices...
+[ Info: Computing cohomology...
+[ Info: Basic Reductions
+[ Info: Removing Max Spanning Tree
+[ Info: kernel computation started...
+[ Info: coreductions started
+[ Info: coreductions removed 16/16 columns.
+[ Info: Cohomology computation complete.
+[ Info: CubicalVRCarrier created with 15 points and 0 cohomology basis vectors.
+┌ Warning: The carrier has trivial first cohomology.
+└ @ CyclingSignatures ~/Work/Projects/hybrid-cycling-signatures/code/CyclingSignatures.jl/src/comparison-space.jl:95
+ERROR: LoadError: Could not reach
+Stacktrace:
+ [1] error(s::String)
+   @ Base ./error.jl:44
+ [2] boxes_bfs_shortest_path(points::Vector{SubArray{Int64, 1, Matrix{Int64}, Tuple{Base.Slice{Base.OneTo{Int64}}, Int64}, true}}, p1::Vector{Int64}, p2::Vector{Int64})
+   @ CyclingSignatures ~/Work/Projects/hybrid-cycling-signatures/code/CyclingSignatures.jl/src/comparison-space.jl:195
+ [3] fix_edge(carrier::CyclingSignatures.CubicalVRCarrier{Int64, SparseArrays.SparseMatrixCSC{Int64, Int64}}, box1::Vector{Int64}, box2::Vector{Int64})
+   @ CyclingSignatures ~/Work/Projects/hybrid-cycling-signatures/code/CyclingSignatures.jl/src/comparison-space.jl:149
+ [4] induced_one_chain(carrier::CyclingSignatures.CubicalVRCarrier{Int64, SparseArrays.SparseMatrixCSC{Int64, Int64}}, cover_boxes::Vector{Vector{Int64}})
+   @ CyclingSignatures ~/Work/Projects/hybrid-cycling-signatures/code/CyclingSignatures.jl/src/comparison-space.jl:123
+ [5] top-level scope
+   @ ~/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/curve_hypothesis_audit/defect_examples/defect2_short.jl:14
+ [6] include(mod::Module, _path::String)
+   @ Base ./Base.jl:309
+ [7] exec_options(opts::Base.JLOptions)
+   @ Base ./client.jl:344
+ [8] _start()
+   @ Base ./client.jl:577
+in expression starting at /home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/curve_hypothesis_audit/defect_examples/defect2_short.jl:14
+[car.pts[:, i] for i = CS.fix_edge(car, [-2, 0], [2, 0])] = [[-2, 0], [-2, -1], [-1, -2], [0, -2], [1, -2], [2, -1], [2, 0]]
+annotate_chain(car, induced_one_chain(car, upper) + edge) = sparsevec([1], [1], 1)
+annotate_chain(car, induced_one_chain(car, lower) + edge) = sparsevec(Int64[], Int64[], 1)

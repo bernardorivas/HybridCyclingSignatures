@@ -1,0 +1,29 @@
+{
+ "label": "archived_pd_raw_compass_chaos",
+ "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait/compass_chaos_positions.csv",
+ "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait/compass_chaos_tangents.csv",
+ "boxsize": 0.3,
+ "sb_radius": 1,
+ "stride": 2,
+ "r_max": 0.3,
+ "report_radii": [
+  0.1,
+  0.2,
+  0.3
+ ],
+ "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait/signatures",
+ "stored_prefix": "subsegments_compass_chaos",
+ "field": 2,
+ "ground_truth": {
+  "type": "tags_csv",
+  "path": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/archived/_ground_truth/pd_raw_compass_chaos_tags.csv"
+ },
+ "metadata_file": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait/signatures/subsegments_compass_chaos_metadata.txt",
+ "metadata_beta1_Y": 0,
+ "metadata_C": 0.3,
+ "metadata_dim": 4,
+ "metadata_samples": 20001,
+ "metadata_samples_post_stride": 10001,
+ "metadata_n_runs": 150,
+ "metadata_r_subdivisions": 101
+}

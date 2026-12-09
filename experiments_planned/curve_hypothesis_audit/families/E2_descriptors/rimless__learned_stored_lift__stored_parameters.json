@@ -1,0 +1,59 @@
+{
+  "label": "rimless__learned_stored_lift__stored_parameters",
+  "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/rimless/learned_stored_lift/stored_parameters/continuous_lift_chyll_v2_phaseB_positions.csv",
+  "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/rimless/learned_stored_lift/stored_parameters/continuous_lift_chyll_v2_phaseB_tangents.csv",
+  "boxsize": 0.3,
+  "sb_radius": 1,
+  "stride": 1,
+  "r_max": 0.002,
+  "report_radii": [
+    0.001,
+    0.002,
+    0.255
+  ],
+  "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/rimless/learned_stored_lift/stored_parameters",
+  "stored_prefix": "subsegments_chyll_v2_phaseB_diff",
+  "field": 2,
+  "package_check": 20,
+  "tri_samples": 1000,
+  "tri_radii": [
+    0.001,
+    0.002,
+    0.255
+  ],
+  "ext_r_max": 0.3,
+  "ext_subdivisions": 61,
+  "edge_maps": "literal,corrected",
+  "ground_truth": {
+    "type": "chyll-tags",
+    "system": "rimless",
+    "model": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/runs/rimless_wheel_phaseB_finetune/model.pt",
+    "config": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/runs/rimless_wheel_phaseB_finetune/config.json",
+    "stored_lift": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/chyll_v2/cycling_signature/data/rimless_wheel/continuous_lift_chyll_v2_phaseB.npy",
+    "n_impacts": 5,
+    "n_s": 50,
+    "max_time": 50.0,
+    "max_step": 0.01
+  },
+  "e2": {
+    "system": "rimless",
+    "arm": "learned_stored_lift",
+    "cell": "stored_parameters",
+    "samples": 960,
+    "dimension": 7,
+    "beta1_Y_stored": 1,
+    "C": 0.3,
+    "h_E2": 0.2533852780420577,
+    "first_grid_radius_above_h_E2": null,
+    "longest_lengths": [
+      270,
+      300
+    ],
+    "eval_radius": 0.001,
+    "n_runs": 100,
+    "segment_lengths": "20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,170,180,190,200,210,220,230,240,250,260,270,280,290,300",
+    "r_subdivisions": 161,
+    "max_rank_stored": 1,
+    "edge_classes_used": "chyll-tags (exporter rerun and re-encoding)"
+  }
+}

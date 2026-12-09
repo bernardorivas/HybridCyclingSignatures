@@ -1,0 +1,30 @@
+{
+ "label": "archived_pd_latent_untrained_compass_period1",
+ "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait_latent_untrained/compass_period1_positions.csv",
+ "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait_latent_untrained/compass_period1_tangents.csv",
+ "boxsize": 0.45,
+ "sb_radius": 1,
+ "stride": 1,
+ "r_max": 0.45,
+ "report_radii": [
+  0.1,
+  0.15,
+  0.3,
+  0.45
+ ],
+ "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait_latent_untrained/signatures",
+ "stored_prefix": "subsegments_compass_period1",
+ "field": 2,
+ "ground_truth": {
+  "type": "tags_csv",
+  "path": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/curve_hypothesis_audit_2026-11-18/archived/_ground_truth/pd_latent_untrained_compass_period1_tags.csv"
+ },
+ "metadata_file": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/period_doubling/data/compass_gait_latent_untrained/signatures/subsegments_compass_period1_metadata.txt",
+ "metadata_beta1_Y": 0,
+ "metadata_C": 0.45,
+ "metadata_dim": 11,
+ "metadata_samples": 24273,
+ "metadata_samples_post_stride": 24273,
+ "metadata_n_runs": 50,
+ "metadata_r_subdivisions": 101
+}

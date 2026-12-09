@@ -1,0 +1,53 @@
+{
+  "label": "compass__exact_suspension_corner_filled_H0p25__boxsize_0p3",
+  "positions": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/exact_suspension_corner_filled_H0p25/boxsize_0p3/compass_phi007_exact_suspension_corner_filled_H0p25_positions.csv",
+  "tangents": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/exact_suspension_corner_filled_H0p25/boxsize_0p3/compass_phi007_exact_suspension_corner_filled_H0p25_tangents.csv",
+  "boxsize": 0.3,
+  "sb_radius": 1,
+  "stride": 1,
+  "r_max": 0.3,
+  "report_radii": [
+    0.05,
+    0.135,
+    0.3
+  ],
+  "stored_dir": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/exact_suspension_corner_filled_H0p25/boxsize_0p3",
+  "stored_prefix": "subsegments_compass_phi007_exact_suspension_corner_filled_H0p25",
+  "field": 2,
+  "package_check": 20,
+  "tri_samples": 1000,
+  "tri_radii": [
+    0.05,
+    0.135,
+    0.3
+  ],
+  "edge_maps": "literal,corrected",
+  "ground_truth": {
+    "type": "npz",
+    "npz": "/home/bernardo/Work/Projects/hybrid-cycling-signatures/code/experiments_planned/outputs/exact_suspension_control_2026-11-17/compass_phi007/comparison_space_betti1_sweep/exact_suspension_corner_filled_H0p25/compass_phi007_exact_suspension_corner_filled_H0p25.npz",
+    "kind_key": "kind",
+    "piece_key": "piece",
+    "kind_map": "0:arc,1:cylinder,2:corner_fill"
+  },
+  "e2": {
+    "system": "compass_phi007",
+    "arm": "exact_suspension_corner_filled_H0p25",
+    "cell": "boxsize_0p3",
+    "samples": 1583,
+    "dimension": 5,
+    "beta1_Y_stored": 1,
+    "C": 0.3,
+    "h_E2": 0.13393059333412666,
+    "first_grid_radius_above_h_E2": 0.135,
+    "longest_lengths": [
+      600,
+      760
+    ],
+    "eval_radius": 0.3,
+    "n_runs": 200,
+    "segment_lengths": "20,30,40,50,60,70,80,90,100,110,120,130,140,150,160,170,180,190,200,210,220,230,240,250,260,270,280,290,300,310,320,330,340,350,360,370,380,390,400,410,420,430,440,450,460,470,480,490,500,510,520,530,540,550,560,570,580,590,600,610,620,630,640,650,660,670,680,690,700,710,720,730,740,750,760",
+    "r_subdivisions": 101,
+    "max_rank_stored": 3,
+    "edge_classes_used": "npz kind and piece arrays (construction)"
+  }
+}
